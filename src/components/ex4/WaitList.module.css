@@ -1,0 +1,37 @@
+.waitList {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  font-weight: bold;
+}
+
+.emptyList {
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+.waitListItem {
+  display: flex;
+  text-align: left;
+  gap: 0.5rem;
+}
+
+.name {
+  width: 35%;
+}
+
+.email {
+  width: 30%;
+}
+
+.tickets {
+  width: 25%;
+  text-align: right;
+}
+
+.deleteButton {
+  width: 10%;
+}

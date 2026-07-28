@@ -1,0 +1,24 @@
+.waitListItemEditor {
+}
+
+.form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.formField {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.controls {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  align-items: center;
+}
+
+.errorMessage {
+  color: pink;
+}
