@@ -1,0 +1,43 @@
+.form {
+  width: 350px;
+  text-align: left;
+}
+
+.formField {
+  display: flex;
+  margin-top: 0.5rem;
+}
+
+.formField label {
+  display: inline-block;
+  width: 80px;
+  text-align: right;
+  line-height: 2.2rem;
+  margin-right: 1rem;
+}
+
+.formField input,
+.formField select,
+.formField div {
+  width: 200px;
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.formField .error {
+  color: red;
+  padding-left: 0;
+}
+
+.form .buttonContainer {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 0.5rem;
+  margin-left: calc(80px + 1rem);
+  gap: 0.5rem;
+}
+
+.form button {
+  font-size: 1.2rem;
+  padding: 0.5rem;
+}

@@ -1,0 +1,16 @@
+.exercise2 {
+  width: 80%;
+}
+
+.totals {
+  display: flex;
+  width: 80%;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.categoryTotal {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}

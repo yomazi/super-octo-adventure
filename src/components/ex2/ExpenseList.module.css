@@ -1,0 +1,102 @@
+.expenseList {
+  border: 1px solid lightblue;
+}
+
+.emptyList {
+}
+
+.expenseItem {
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.2rem 1rem;
+}
+
+.description {
+  font-size: 1rem;
+  color: white;
+  width: 60%;
+  text-align: left;
+}
+
+.category {
+  width: 20%;
+  text-align: left;
+}
+
+.amount {
+  width: 20%;
+  text-align: right;
+}
+
+.buttonSection {
+  display: flex;
+  margin-top: 1rem;
+  justify-content: flex-end;
+}
+
+button {
+  border: 1px solid transparent;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+button:hover {
+  border-color: grey;
+  color: white;
+  background-color: black;
+}
+
+.modalBackground {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.modal {
+  position: absolute;
+  box-sizing: border-box;
+  padding: 1rem;
+  width: 500px;
+  height: 400px;
+  left: calc(50% - 250px);
+  top: calc(50% - 230px);
+  background-color: black;
+  border: 1px solid grey;
+}
+
+.modalButtonSection {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.header {
+  text-align: left;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.formField {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.formField label {
+  display: inline-block;
+  width: 25%;
+  text-align: right;
+  margin-right: 0.5rem;
+}
+
+.errorMessage {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: darkred;
+}

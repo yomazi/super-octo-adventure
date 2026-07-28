@@ -1,0 +1,42 @@
+.shiftList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.filter {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.shift {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 0.3rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.name {
+  width: 55%;
+}
+
+.date,
+.role,
+.hours {
+  width: 15%;
+}
+
+.date,
+.hours {
+  text-align: right;
+}

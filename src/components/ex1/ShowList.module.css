@@ -1,0 +1,52 @@
+.showList {
+  width: 400px;
+  height: 400px;
+  justify-content: flex-start;
+  overflow: auto;
+}
+.show {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.showName {
+  text-align: left;
+  font-size: 1rem;
+}
+
+.showMetadata {
+  display: flex;
+  font-size: 0.8rem;
+}
+
+.showDate {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.upcoming {
+  color: lightblue;
+}
+
+.confirmed {
+  color: green;
+}
+
+.canceled {
+  color: red;
+}
+
+.buttonContainer {
+  display: none;
+}
+
+.show:hover .buttonContainer {
+  display: flex;
+  margin: 0 1rem;
+  gap: 0.5rem;
+  align-items: flex-end;
+}
+
+.buttonContainer button {
+  height: 1.5rem;
+}

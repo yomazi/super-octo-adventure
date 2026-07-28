@@ -1,0 +1,15 @@
+.shiftEditor {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.formField {
+  display: flex;
+  gap: 0.25rem;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.5rem;
+}
