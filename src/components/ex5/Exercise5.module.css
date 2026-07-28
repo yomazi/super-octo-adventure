@@ -1,0 +1,60 @@
+.checkInForm {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.formField {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.controls {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.checkInError {
+  color: pink;
+  font-size: 0.8rem;
+}
+
+.checkInList {
+  border-top: 1px solid lightgrey;
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.checkin {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  padding-bottom: 0.5rem;
+}
+
+.checkin .name {
+  font-weight: bold;
+  width: 40%;
+}
+
+.checkin .station {
+  width: 40%;
+}
+
+.checkin .deleteButton {
+  width: 20%;
+  justify-self: flex-end;
+}
+
+.checkInCounter {
+  border-top: 1px solid lightgrey;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+.countValue {
+  display: flex;
+  gap: 0.25rem;
+}
