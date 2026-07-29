@@ -1,0 +1,63 @@
+.exercise7 {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 1rem;
+}
+
+.loanEditor {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.formField {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.validationError {
+  color: pink;
+  font-size: 0.8rem;
+}
+
+.loanList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.loan {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.loan .name,
+.loan .item,
+.loan .dueDate {
+  width: 10rem;
+}
+
+.loan .extensionCount {
+  width: 3rem;
+}
+
+.loan .cannotExtend {
+  color: red;
+  font-weight: bold;
+}
+.overdueLoan .dueDate {
+  color: pink;
+}
+
+.overdueLoanBy14Days .dueDate {
+  color: red;
+  font-weight: bold;
+}
+
+.filterAndSort {
+  display: flex;
+  gap: 0.5rem;
+}
