@@ -1,0 +1,78 @@
+.main {
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+.itemEditor {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.formField {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.errorMessage {
+  color: pink;
+  font-size: 0.8rem;
+}
+
+.itemListSortFilter {
+  margin-top: 1rem;
+  gap: 0.25rem;
+}
+
+.itemList {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 0.25rem;
+}
+
+.item .description,
+.item .location {
+  width: 30%;
+}
+
+.item .date {
+  width: 15%;
+}
+
+.item .oldDate {
+  color: pink;
+  font-weight: bold;
+}
+.item .claimed,
+.item .unclaimed {
+  width: 10%;
+}
+
+.item .claimed {
+  color: green;
+}
+
+.item .unclaimed {
+  color: pink;
+}
+
+.itemCounts {
+  margin-top: 1rem;
+}
+
+.archivedItems {
+  margin-top: 2rem;
+}
