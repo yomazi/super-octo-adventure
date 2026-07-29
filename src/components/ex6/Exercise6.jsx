@@ -1,6 +1,7 @@
 // level 1: 22 minutes
 // level 2: 21 minutes
 // level 3: 27 minutes
+// level 4: 20 minutes
 
 import styles from "./Exercise6.module.css";
 import { useState } from "react";

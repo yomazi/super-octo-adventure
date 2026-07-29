@@ -1,6 +1,7 @@
 // level 1 - 22 minutes, clean
 // level 2 - 15 minutes, clean (one styling bug)
 // level 3 - 23 minutes, two bugs
+// level 4 - 13 minutes, clean
 
 import styles from "./Exercise7.module.css";
 import { useState } from "react";
