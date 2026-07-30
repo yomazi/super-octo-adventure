@@ -1,0 +1,23 @@
+section {
+  margin-top: 1rem;
+}
+
+.item {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.item.name,
+.item.price,
+.item.quantity {
+  width: 10rem;
+}
+
+.item .invalid {
+  border: 1px solid red;
+}
+
+.item input {
+  width: 100%;
+  outline: none;
+}
