@@ -1,8 +1,9 @@
 import "./App.css";
 
-import Exercise8 from "./components/ex8/Exercise8";
+import Main from "./components/ex9/Main";
+
 function App() {
-  return <Exercise8 />;
+  return <Main />;
 }
 
 export default App;

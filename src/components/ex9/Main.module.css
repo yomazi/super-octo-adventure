@@ -1,0 +1,59 @@
+section {
+  margin-top: 1rem;
+}
+
+.main {
+}
+
+.volunteerShiftList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.volunteerShiftEditor {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.formField {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.errorMessage {
+  font-size: 0.8rem;
+  color: pink;
+}
+
+.shift {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.shift div {
+  width: 8rem;
+}
+
+.shift .badgeOfHonor {
+  font-weight: bold;
+  color: green;
+}
+.shift .hours {
+  width: 3rem;
+}
+
+.totalHours {
+  font-weight: bold;
+}
+
+.filterAndSort {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filterExportableReport {
+  display: flex;
+  gap: 0.5rem;
+}
